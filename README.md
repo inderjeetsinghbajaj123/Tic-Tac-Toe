@@ -1,7 +1,7 @@
 # Tic-Tac-Toe Game
 
 ## Description
-A simple Tic-Tac-Toe game built with [language/platform you are using, e.g., Python or JavaScript]. Play against another player on the same computer.
+A simple Tic-Tac-Toe game built with JavaScript. Play against another player on the same computer.
 
 ## How to Play
 1. Run the game file (`main.py` / `index.html` / whatever your main file is)
